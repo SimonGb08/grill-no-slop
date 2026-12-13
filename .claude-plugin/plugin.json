@@ -1,0 +1,8 @@
+{
+  "name": "grill-no-slop",
+  "version": "1.0.0",
+  "description": "Grills you about a plan or a draft, then writes, edits or audits text without AI slop.",
+  "author": { "name": "SimonGb08" },
+  "license": "MIT",
+  "repository": "https://github.com/SimonGb08/grill-no-slop"
+}
